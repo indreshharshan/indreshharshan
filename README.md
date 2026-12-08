@@ -182,37 +182,6 @@ A **travel discovery platform** built for wanderers — explore curated destinat
 
 <br/>
 
-<!-- ──────────── BLOODLINK ──────────── -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:7f0000,100:d32f2f&height=50&text=🩸%20%20BLOODLINK%20%E2%80%94%20COMING%20SOON&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%"/>
-</div>
-
-<table>
-<tr>
-<td>
-
-Real-time **Blood Donor Finder** with role-based portals for Donors, Hospitals & Admins. Live request matching and status tracking powered by Socket.io.
-
-**Tech Stack:**&nbsp;
-![React](https://img.shields.io/badge/React-1a0000?style=flat-square&logo=react&logoColor=ff5252)
-![Node.js](https://img.shields.io/badge/Node.js-1a0000?style=flat-square&logo=node.js&logoColor=ff5252)
-![MongoDB](https://img.shields.io/badge/MongoDB-1a0000?style=flat-square&logo=mongodb&logoColor=ff5252)
-![Socket.io](https://img.shields.io/badge/Socket.io-1a0000?style=flat-square&logo=socket.io&logoColor=ff5252)
-
-**Highlights:** `Real-time Matching` &nbsp;·&nbsp; `Role-Based Auth` &nbsp;·&nbsp; `Socket.io` &nbsp;·&nbsp; `3 Portals`
-
-![Coming Soon](https://img.shields.io/badge/🚧%20In%20Progress-Dropping%20Soon-orange?style=for-the-badge&labelColor=1a0000)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:d32f2f,50:7f0000,100:1a0000&height=4" width="100%"/>
-</div>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px" />
-
 ## 🛠️ Tech Stack
 
 <div align="center">
