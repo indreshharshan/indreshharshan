@@ -98,16 +98,6 @@ Full-stack **beauty service booking** platform with three separate portals — U
 **AI-powered healthcare assistant** combining a modern multilingual web interface with a Python machine-learning pipeline to deliver smarter, faster medical insights.
 
 **Tech Stack:**&nbsp;
-![React](https://img.shields.io/badge/React_19-021a1a?style=flat-square&logo=react&logoColor=14b8a6)
-![Vite](https://img.shields.io/badge/Vite-021a1a?style=flat-square&logo=vite&logoColor=14b8a6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-021a1a?style=flat-square&logo=tailwindcss&logoColor=14b8a6)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-021a1a?style=flat-square&logo=framer&logoColor=14b8a6)
-![React Router](https://img.shields.io/badge/React_Router-021a1a?style=flat-square&logo=reactrouter&logoColor=14b8a6)
-![i18next](https://img.shields.io/badge/i18next-021a1a?style=flat-square&logo=i18next&logoColor=14b8a6)
-![Node.js](https://img.shields.io/badge/Node.js-021a1a?style=flat-square&logo=node.js&logoColor=14b8a6)
-![Express](https://img.shields.io/badge/Express-021a1a?style=flat-square&logo=express&logoColor=14b8a6)
-![Multer](https://img.shields.io/badge/Multer-021a1a?style=flat-square&logoColor=14b8a6)
-![CORS](https://img.shields.io/badge/CORS-021a1a?style=flat-square&logoColor=14b8a6)
 ![Python](https://img.shields.io/badge/Python-021a1a?style=flat-square&logo=python&logoColor=14b8a6)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-021a1a?style=flat-square&logo=scikitlearn&logoColor=14b8a6)
 ![pandas](https://img.shields.io/badge/pandas-021a1a?style=flat-square&logo=pandas&logoColor=14b8a6)
