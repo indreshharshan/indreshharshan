@@ -1,26 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Indresh%20Harshan%20J%20P&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20(MERN)&descAlignY=58&descSize=16&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0f0c29,70:302b63,100:1a1040&height=230&section=header&text=Indresh%20Harshan%20J%20P&fontSize=42&fontColor=c4b5fd&fontAlignY=36&desc=Full%20Stack%20Developer%20(MERN)%20%7C%20AI%20%26%20Real-time%20Apps&descAlignY=58&descSize=17&descColor=8b5cf6&animation=twinkling&stroke=7c3aed&strokeWidth=1" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&background=00000000&center=true&vCenter=true&width=760&lines=Full+Stack+MERN+Developer;Building+Real-time+Applications+with+Socket.io;RESTful+APIs+%7C+MongoDB+%7C+React.js;Integrating+ML+%26+AI+into+Web+Apps;CSE+Student+at+Excel+Engineering+College%2C+Salem;Open+to+SDE+Roles+%E2%80%94+Bengaluru+%7C+Chennai+%7C+Hyderabad" alt="Typing SVG" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;Building+Real-time+Applications+with+Socket.io;RESTful+APIs+%7C+MongoDB+%7C+React.js;CSE+Student+at+Excel+Engineering+College%2C+Salem;Open+to+SDE+Roles+%E2%80%94+Bengaluru+%7C+Chennai+%7C+Hyderabad)](https://git.io/typing-svg)
-
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/indreshharshan/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0a0a14?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/>
 </a>&nbsp;
 <a href="https://github.com/indreshharshan">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-0a0a14?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/>
 </a>&nbsp;
 <a href="mailto:indreshharshan26@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-0a0a14?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/>
 </a>
 
 <br/><br/>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px" />
+<img src="https://komarev.com/ghpvc/?username=indreshharshan&color=7c3aed&style=flat-square&label=PROFILE+VIEWS&labelColor=0a0a14" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:a78bfa,100:0f0c29&height=2" width="100%"/>
 
 </div>
 
@@ -42,7 +44,9 @@
 
 <br clear="right"/>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:a78bfa,100:0f0c29&height=2" width="100%"/>
+</div>
 
 ## 🚀 Featured Projects
 
@@ -116,27 +120,29 @@ Full-stack **beauty service booking** platform with three separate portals — U
 
 <br/>
 
-<!-- ──────────── STOCK SIGNALIST ──────────── -->
+<!-- ──────────── AI DOCTOR ASSISTANT ──────────── -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061a06,50:1b5e20,100:69f0ae&height=50&text=📈%20%20STOCK%20SIGNALIST&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:021a1a,50:0d4d4d,100:14b8a6&height=50&text=🩺%20%20AI%20DOCTOR%20ASSISTANT&fontSize=22&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%"/>
 </div>
 
 <table>
 <tr>
 <td>
 
-Stock market **signal tracker** delivering live data insights, buy/sell signal indicators, and a clean analytics dashboard for smarter trading decisions.
+**AI-powered healthcare assistant** that combines a modern multilingual web interface with a Python machine-learning pipeline to support smarter, faster medical insights. Built as a 3-layer full-stack system — React frontend, Node.js API, and an ML engine.
 
-**Tech Stack:**&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-061a06?style=flat-square&logo=javascript&logoColor=69f0ae)
-![React](https://img.shields.io/badge/React-061a06?style=flat-square&logo=react&logoColor=69f0ae)
-![Charts](https://img.shields.io/badge/Charts.js-061a06?style=flat-square&logo=chartdotjs&logoColor=69f0ae)
-![Vercel](https://img.shields.io/badge/Vercel-69f0ae?style=flat-square&logo=vercel&logoColor=black)
+**Tech Stack:**
 
-**Highlights:** `Live Market Data` &nbsp;·&nbsp; `Buy/Sell Signals` &nbsp;·&nbsp; `Analytics Dashboard` &nbsp;·&nbsp; `Clean UI`
+| Layer | Stack |
+|:------|:------|
+| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React_19-021a1a?style=flat-square&logo=react&logoColor=14b8a6) ![Vite](https://img.shields.io/badge/Vite-021a1a?style=flat-square&logo=vite&logoColor=14b8a6) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-021a1a?style=flat-square&logo=tailwindcss&logoColor=14b8a6) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-021a1a?style=flat-square&logo=framer&logoColor=14b8a6) ![React Router](https://img.shields.io/badge/React_Router-021a1a?style=flat-square&logo=reactrouter&logoColor=14b8a6) ![i18next](https://img.shields.io/badge/i18next-021a1a?style=flat-square&logo=i18next&logoColor=14b8a6) |
+| ⚙️ **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-021a1a?style=flat-square&logo=node.js&logoColor=14b8a6) ![Express](https://img.shields.io/badge/Express-021a1a?style=flat-square&logo=express&logoColor=14b8a6) ![Multer](https://img.shields.io/badge/Multer-021a1a?style=flat-square&logoColor=14b8a6) ![CORS](https://img.shields.io/badge/CORS-021a1a?style=flat-square&logoColor=14b8a6) |
+| 🧬 **ML** | ![Python](https://img.shields.io/badge/Python-021a1a?style=flat-square&logo=python&logoColor=14b8a6) ![scikit-learn](https://img.shields.io/badge/scikit--learn-021a1a?style=flat-square&logo=scikitlearn&logoColor=14b8a6) ![pandas](https://img.shields.io/badge/pandas-021a1a?style=flat-square&logo=pandas&logoColor=14b8a6) ![PyTorch](https://img.shields.io/badge/PyTorch-021a1a?style=flat-square&logo=pytorch&logoColor=14b8a6) ![torchvision](https://img.shields.io/badge/torchvision-14b8a6?style=flat-square) |
 
-<a href="https://stock-signalist.vercel.app">
-<img src="https://img.shields.io/badge/🔗%20View%20Live%20Demo-%20%20%20-69f0ae?style=for-the-badge&labelColor=061a06"/>
+**Highlights:** `ML-Powered Insights` &nbsp;·&nbsp; `Multilingual (i18n)` &nbsp;·&nbsp; `File Upload Support` &nbsp;·&nbsp; `Smooth Animated UI`
+
+<a href="https://ai-doctor-assist.vercel.app/">
+<img src="https://img.shields.io/badge/🔗%20View%20Live%20Demo-%20%20%20-14b8a6?style=for-the-badge&labelColor=021a1a"/>
 </a>
 
 </td>
@@ -144,7 +150,7 @@ Stock market **signal tracker** delivering live data insights, buy/sell signal i
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:69f0ae,50:1b5e20,100:061a06&height=4" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14b8a6,50:0d4d4d,100:021a1a&height=4" width="100%"/>
 </div>
 
 <br/>
@@ -189,7 +195,9 @@ A **travel discovery platform** built for wanderers — explore curated destinat
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-1a1a2e?style=for-the-badge&logo=vite&logoColor=FFD62E)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -199,6 +207,13 @@ A **travel discovery platform** built for wanderers — explore curated destinat
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+
+**Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 **Database & Cloud**
 
@@ -214,7 +229,9 @@ A **travel discovery platform** built for wanderers — explore curated destinat
 
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:a78bfa,100:0f0c29&height=2" width="100%"/>
+</div>
 
 ## 📊 GitHub Stats
 
@@ -227,32 +244,33 @@ A **travel discovery platform** built for wanderers — explore curated destinat
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=indreshharshan&theme=tokyonight&hide_border=false&border_radius=10)
 
-<br/>
-
-<br/>
+<br/><br/>
 
 ### 📈 Contribution Activity
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=indreshharshan&theme=tokyo-night&bg_color=1a1b27&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:a78bfa,100:0f0c29&height=2" width="100%"/>
+</div>
 
+<div align="center">
 
 ### 💬 Let's Connect & Build Something Amazing!
 
 <br/>
 
-<a href="https://www.linkedin.com/in/indreshharshan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
-<a href="https://github.com/indreshharshan"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;
-<a href="mailto:indreshharshan26@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/indreshharshan/"><img src="https://img.shields.io/badge/LinkedIn-0a0a14?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/></a>&nbsp;
+<a href="https://github.com/indreshharshan"><img src="https://img.shields.io/badge/GitHub-0a0a14?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/></a>&nbsp;
+<a href="mailto:indreshharshan26@gmail.com"><img src="https://img.shields.io/badge/Gmail-0a0a14?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=0a0a14&color=302b63"/></a>
 
 <br/><br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=A78BFA&center=true&vCenter=true&width=650&lines=%22Code+is+not+just+syntax+—+it%27s+a+solution+to+someone%27s+problem.%22;Always+learning.+Always+building.+Always+improving.+🚀;Open+to+SDE+Opportunities+in+BLR+%7C+CHN+%7C+HYD+🎯)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=A78BFA&background=00000000&center=true&vCenter=true&width=700&lines=%22Code+is+not+just+syntax+%E2%80%94+it%27s+a+solution+to+someone%27s+problem.%22;Always+learning.+Always+building.+Always+improving.+%F0%9F%9A%80;Open+to+SDE+Opportunities+in+BLR+%7C+CHN+%7C+HYD+%F0%9F%8E%AF" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=160&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=a78bfa&fontAlignY=65&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:1a1040,70:302b63,100:0f0c29&height=220&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=c4b5fd&fontAlignY=62&desc=Let's%20build%20something%20great%20together&descAlignY=80&descSize=15&descColor=8b5cf6&animation=twinkling&stroke=7c3aed&strokeWidth=1" />
 
 </div>
