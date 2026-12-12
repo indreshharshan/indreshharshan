@@ -22,9 +22,6 @@
 
 <br/>
 
-Computer Science Engineering student (2023 – 2027) at **Excel Engineering College, Salem**, specializing in the **MERN stack**. I design and build scalable, responsive and user-centric web applications, from RESTful APIs and database design to clean, maintainable frontend architecture, and I integrate machine learning and real-time features into the products I build.
-
-Currently seeking **full-time Software Engineer** opportunities in **Bengaluru · Chennai · Hyderabad**.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
