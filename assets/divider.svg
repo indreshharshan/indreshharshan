@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24" fill="none" role="img"><defs>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#30363d" stop-opacity="0"/><stop offset=".5" stop-color="#30363d"/><stop offset="1" stop-color="#30363d" stop-opacity="0"/></linearGradient>
+<linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".8" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient>
+<linearGradient id="ef" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="em"><rect width="1000" height="24" fill="url(#ef)"/></mask>
+<filter id="g" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<style>
+.cm{animation:cm 4.5s linear infinite}
+@keyframes cm{from{transform:translateX(-160px)}to{transform:translateX(1020px)}}
+.gl{animation:gl 2.2s ease-in-out infinite alternate}
+@keyframes gl{from{opacity:.55}to{opacity:1}}
+</style></defs>
+<rect x="0" y="11" width="1000" height="2" fill="url(#lg)"/>
+<g mask="url(#em)"><g class="cm"><rect x="0" y="11" width="150" height="2" fill="url(#cg)"/>
+<circle class="gl" cx="150" cy="12" r="5" fill="#f778ba" filter="url(#g)"/><circle cx="150" cy="12" r="2.2" fill="#fff"/></g></g>
+</svg>

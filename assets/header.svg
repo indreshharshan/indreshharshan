@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" fill="none" role="img">
+<defs>
+<clipPath id="cp"><rect width="1000" height="300" rx="16"/></clipPath>
+
+<pattern id="gp" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#fff" stroke-opacity=".06"/></pattern>
+<radialGradient id="gf" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="gm"><rect width="1000" height="300" fill="url(#gf)"/></mask>
+<filter id="bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+<linearGradient id="ng" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ul" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba" stop-opacity="0"/></linearGradient>
+<mask id="nm" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="300"><text class="name" x="500" y="132" text-anchor="middle" fill="#fff">Indresh Harshan J P</text></mask>
+
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+
+.rise{animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.grid{animation:grid 8s linear infinite}
+@keyframes grid{to{transform:translate(40px,40px)}}
+.o1{animation:o1 14s ease-in-out infinite alternate}
+@keyframes o1{to{transform:translate(120px,50px)}}
+.o2{animation:o2 17s ease-in-out infinite alternate}
+@keyframes o2{to{transform:translate(-140px,-40px)}}
+.o3{animation:o3 20s ease-in-out infinite alternate}
+@keyframes o3{to{transform:translate(90px,70px)}}
+.tok{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:16px;fill:#58a6ff;opacity:0;animation:tok 9s ease-in-out infinite}
+@keyframes tok{0%{opacity:0;transform:translateY(0)}20%{opacity:.35}80%{opacity:.35}100%{opacity:0;transform:translateY(-70px)}}
+.sweep{animation:sweep 6s ease-in-out 1.5s infinite backwards}
+@keyframes sweep{0%{transform:translateX(-300px) skewX(-20deg)}60%,100%{transform:translateX(1300px) skewX(-20deg)}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.pl{transform-box:fill-box;transform-origin:center;animation:pl 3.2s ease-in-out infinite}
+@keyframes pl{0%,100%{transform:scaleX(.35);opacity:.6}50%{transform:scaleX(1);opacity:1}}
+.name{font-size:56px;font-weight:800;letter-spacing:-1px}
+.sub{font-size:14px;letter-spacing:5px;fill:#8b949e;font-weight:600}
+.tl{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:19px;fill:#c9d1d9;opacity:0}
+.pill{font-size:11.5px;letter-spacing:1.6px;fill:#3fb950;font-weight:700}
+
+.t0{animation:t0 16s 1.4s infinite}
+@keyframes t0{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(35,end)}11%{opacity:1;clip-path:inset(0 0 0 0)}22%{opacity:1;clip-path:inset(0 0 0 0)}23%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+.c0{opacity:0;animation:c0 16s 1.4s infinite}
+@keyframes c0{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(35,end)}11%{opacity:1;transform:translateX(399.0px)}22%{opacity:1;transform:translateX(399.0px)}23%,100%{opacity:0;transform:translateX(399.0px)}}
+
+.t1{animation:t1 16s 5.4s infinite}
+@keyframes t1{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(29,end)}11%{opacity:1;clip-path:inset(0 0 0 0)}22%{opacity:1;clip-path:inset(0 0 0 0)}23%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+.c1{opacity:0;animation:c1 16s 5.4s infinite}
+@keyframes c1{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(29,end)}11%{opacity:1;transform:translateX(330.6px)}22%{opacity:1;transform:translateX(330.6px)}23%,100%{opacity:0;transform:translateX(330.6px)}}
+
+.t2{animation:t2 16s 9.4s infinite}
+@keyframes t2{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(46,end)}11%{opacity:1;clip-path:inset(0 0 0 0)}22%{opacity:1;clip-path:inset(0 0 0 0)}23%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+.c2{opacity:0;animation:c2 16s 9.4s infinite}
+@keyframes c2{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(46,end)}11%{opacity:1;transform:translateX(524.4px)}22%{opacity:1;transform:translateX(524.4px)}23%,100%{opacity:0;transform:translateX(524.4px)}}
+
+.t3{animation:t3 16s 13.4s infinite}
+@keyframes t3{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(51,end)}11%{opacity:1;clip-path:inset(0 0 0 0)}22%{opacity:1;clip-path:inset(0 0 0 0)}23%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+.c3{opacity:0;animation:c3 16s 13.4s infinite}
+@keyframes c3{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(51,end)}11%{opacity:1;transform:translateX(581.4px)}22%{opacity:1;transform:translateX(581.4px)}23%,100%{opacity:0;transform:translateX(581.4px)}}
+
+</style>
+</defs>
+<rect width="1000" height="300" rx="16" fill="#0d1117"/>
+<g clip-path="url(#cp)">
+
+<g mask="url(#gm)"><rect class="grid" x="-40" y="-40" width="1080" height="380" fill="url(#gp)"/></g>
+<g filter="url(#bl)">
+<circle class="o1" cx="170" cy="90" r="130" fill="#1f6feb" opacity=".38"/>
+<circle class="o2" cx="830" cy="240" r="150" fill="#8957e5" opacity=".32"/>
+<circle class="o3" cx="500" cy="-10" r="110" fill="#db61a2" opacity=".2"/>
+</g>
+<text class="tok" x="90" y="250" style="animation-delay:0s">&lt;/&gt;</text><text class="tok" x="900" y="80" style="animation-delay:2s">{ }</text><text class="tok" x="170" y="95" style="animation-delay:4s">=&gt;</text><text class="tok" x="850" y="255" style="animation-delay:1s">[ ]</text><text class="tok" x="55" y="160" style="animation-delay:6s">&amp;&amp;</text><text class="tok" x="925" y="165" style="animation-delay:3s">npm</text><text class="tok" x="110" y="285" style="animation-delay:5s">async</text><text class="tok" x="760" y="45" style="animation-delay:7s">import</text>
+<g class="rise" style="animation-delay:0s">
+<rect x="385" y="24" width="230" height="28" rx="14" fill="#0d1117" stroke="#238636" stroke-opacity=".7"/>
+<circle cx="407" cy="38" r="4" fill="#3fb950"/><circle class="ping" cx="407" cy="38" r="4" fill="#3fb950"/>
+<text class="pill" x="420" y="42.5">OPEN TO OPPORTUNITIES</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+<text class="name" x="500" y="132" text-anchor="middle" fill="url(#ng)">Indresh Harshan J P</text>
+<g mask="url(#nm)"><rect class="sweep" x="0" y="0" width="120" height="300" fill="url(#sh)"/></g>
+</g>
+<text class="sub rise" x="500" y="170" text-anchor="middle" style="animation-delay:.5s">FULL STACK DEVELOPER · MERN</text>
+<rect class="pl" x="400" y="186" width="200" height="2" rx="1" fill="url(#ul)"/>
+<text class="tl t0" x="300.5" y="242" textLength="399.0" lengthAdjust="spacingAndGlyphs">Building scalable MERN applications</text>
+<rect class="c0" x="300.5" y="224" width="2.5" height="24" rx="1" fill="#58a6ff"/>
+<text class="tl t1" x="334.7" y="242" textLength="330.6" lengthAdjust="spacingAndGlyphs">Real-time apps with Socket.io</text>
+<rect class="c1" x="334.7" y="224" width="2.5" height="24" rx="1" fill="#58a6ff"/>
+<text class="tl t2" x="237.8" y="242" textLength="524.4" lengthAdjust="spacingAndGlyphs">Integrating machine learning into web products</text>
+<rect class="c2" x="237.8" y="224" width="2.5" height="24" rx="1" fill="#58a6ff"/>
+<text class="tl t3" x="209.3" y="242" textLength="581.4" lengthAdjust="spacingAndGlyphs">Open to SDE roles · Bengaluru | Chennai | Hyderabad</text>
+<rect class="c3" x="209.3" y="224" width="2.5" height="24" rx="1" fill="#58a6ff"/>
+
+
+</g>
+<rect x=".5" y=".5" width="999" height="299" rx="16" stroke="#30363d"/>
+</svg>

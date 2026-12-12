@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" fill="none" role="img">
+<defs>
+<clipPath id="cp"><rect width="1000" height="130" rx="14"/></clipPath>
+
+<linearGradient id="bgg" x1="0" x2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0e2c2e"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6" stop-opacity="0"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#14b8a6" stop-opacity=".35"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.shim{animation:shim 6s ease-in-out infinite}
+@keyframes shim{0%{transform:translateX(-300px) skewX(-20deg)}55%,100%{transform:translateX(1300px) skewX(-20deg)}}
+.cm{animation:cm 5s linear infinite}
+@keyframes cm{from{transform:translateX(-200px)}to{transform:translateX(1020px)}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.pr{animation:pr 7s ease-in-out infinite;opacity:0}
+@keyframes pr{0%{opacity:0;transform:translateY(0)}25%{opacity:.5}75%{opacity:.5}100%{opacity:0;transform:translateY(-60px)}}
+.num{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:20px;font-weight:700;fill:#14b8a6}
+.pn{font-size:30px;font-weight:800;fill:#f0f6fc;letter-spacing:-.3px}
+.pt{font-size:15px;fill:#9da7b3}
+.live{font-size:11.5px;font-weight:700;letter-spacing:1.6px;fill:#14b8a6}
+
+</style>
+</defs>
+<rect width="1000" height="130" rx="14" fill="#0d1117"/>
+<g clip-path="url(#cp)">
+
+<rect width="1000" height="130" fill="url(#bgg)"/>
+<circle cx="70" cy="62" r="90" fill="url(#gl)"/>
+<circle class="pr" cx="725" cy="98" r="1.6" fill="#14b8a6" style="animation-delay:0.0s"/><circle class="pr" cx="698" cy="86" r="1.9" fill="#14b8a6" style="animation-delay:1.0s"/><circle class="pr" cx="629" cy="115" r="1.9" fill="#14b8a6" style="animation-delay:2.0s"/><circle class="pr" cx="590" cy="90" r="1.5" fill="#14b8a6" style="animation-delay:3.0s"/><circle class="pr" cx="507" cy="94" r="2.1" fill="#14b8a6" style="animation-delay:4.0s"/><circle class="pr" cx="705" cy="90" r="1.7" fill="#14b8a6" style="animation-delay:5.0s"/><circle class="pr" cx="317" cy="80" r="1.9" fill="#14b8a6" style="animation-delay:6.0s"/>
+<g class="rise">
+<circle class="spin" cx="70" cy="62" r="36" stroke="#14b8a6" stroke-width="1.6" stroke-dasharray="5 8" opacity=".9"/>
+<circle cx="70" cy="62" r="27" fill="#0f3636" stroke="#14b8a6" stroke-opacity=".5"/>
+<text class="num" x="70" y="69" text-anchor="middle">03</text>
+</g>
+<text class="pn rise" x="130" y="62" style="animation-delay:.15s">AI Doctor Assistant</text>
+<text class="pt rise" x="130" y="92" style="animation-delay:.3s">Healthcare assistant · ML-powered · Multilingual</text>
+<g class="rise" style="animation-delay:.4s">
+<rect x="838" y="44" width="122" height="34" rx="17" fill="#0d1117" stroke="#14b8a6" stroke-opacity=".7"/>
+<circle cx="860" cy="61" r="4" fill="#3fb950"/><circle class="ping" cx="860" cy="61" r="4" fill="#3fb950"/>
+<text class="live" x="874" y="65.5">LIVE DEMO</text>
+</g>
+<rect class="shim" x="0" y="0" width="120" height="130" fill="url(#sh)"/>
+<rect x="0" y="127" width="1000" height="3" fill="#14b8a6" opacity=".12"/>
+<rect class="cm" x="0" y="127" width="200" height="3" fill="url(#cg)"/>
+
+</g>
+<rect x=".5" y=".5" width="999" height="129" rx="14" stroke="#30363d"/>
+</svg>
